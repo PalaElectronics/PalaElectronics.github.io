@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Page not found — PALA Creative Portfolio.">
+  <meta name="theme-color" content="#101010">
+  <meta name="robots" content="noindex">
+  <title>404 — PALA</title>
+
+  <script>
+    (function () {
+      // Fix relative asset paths when 404 is served from a nested URL on GitHub Pages.
+      var host = location.hostname;
+      if (host.endsWith('github.io')) {
+        var parts = location.pathname.split('/').filter(Boolean);
+        if (parts.length > 0) {
+          var base = document.createElement('base');
+          base.href = '/' + parts[0] + '/';
+          document.head.prepend(base);
+        }
+      }
+    })();
+  </script>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header scrolled" id="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="PALA home">
+        <span class="brand-wordmark">PALA</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="about.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-status" aria-hidden="true">
+        <span class="status-dot"></span>
+        <span>Portfolio / 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="error-page">
+    <div class="error-inner">
+      <p class="section-label reveal">
+        <span class="label-index">404 /</span>
+        <span class="label-line" aria-hidden="true"></span>
+        <span class="label-text">Page not found</span>
+      </p>
+      <p class="error-code reveal reveal-delay-1">404</p>
+      <h1 class="error-title reveal reveal-delay-2">This page doesn't exist.</h1>
+      <p class="error-text reveal reveal-delay-2">
+        The page you're looking for may have been moved, renamed, or never existed.
+        Let's get you back to the work.
+      </p>
+      <div class="reveal reveal-delay-3">
+        <a class="btn btn-primary" href="index.html">
+          <span>Back to home</span>
+          <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-wordmark">PALA<span class="brand-dot" aria-hidden="true"></span></span>
+        <p class="footer-tagline">Designing. Experimenting. Creating.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <span>&copy; <span id="footer-year"></span> Jay / Pala</span>
+        <span>Grafisch Lyceum Rotterdam</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navigation.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Pala (Jay) — a collection of graphic design, branding, typography, digital design and school projects.">
+  <meta name="author" content="Jay (Pala)">
+  <meta name="theme-color" content="#101010">
+
+  <meta property="og:title" content="Projects — PALA">
+  <meta property="og:description" content="A collection of creative work and school projects by Jay (Pala).">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/placeholder-01.jpg">
+
+  <title>Projects — PALA</title>
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <noscript>
+    <style>
+      .page-loader { display: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-wordmark">PALA<span>.</span></span>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html" aria-label="PALA home">
+        <span class="brand-wordmark">PALA</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="about.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-status" aria-hidden="true">
+        <span class="status-dot"></span>
+        <span>Portfolio / 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ==================== LIST VIEW ==================== -->
+    <div id="projects-list-view" class="projects-list-view">
+
+      <!-- Page hero -->
+      <section class="page-hero" aria-labelledby="projects-page-title">
+        <div class="page-hero-inner">
+          <div class="page-hero-top">
+            <p class="breadcrumb">
+              <a href="index.html">Home</a>
+              <span class="sep" aria-hidden="true">/</span>
+              <span class="current" aria-current="page">Projects</span>
+            </p>
+            <p class="section-label">
+              <span class="label-index">Archive</span>
+              <span class="label-line" aria-hidden="true"></span>
+              <span class="label-text">All work</span>
+            </p>
+          </div>
+
+          <h1 class="page-title reveal" id="projects-page-title">
+            The<br><span class="title-muted">work.</span>
+          </h1>
+
+          <div class="page-hero-bottom reveal reveal-delay-1">
+            <p class="page-lead">
+              A growing collection of school assignments, personal experiments and creative projects.
+              Every piece is part of my process &mdash; learning, trying, and building my own visual style.
+            </p>
+            <p class="page-hero-meta">
+              <span id="projects-total-count">0</span> Projects<br>
+              Grafisch Lyceum Rotterdam
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter bar -->
+      <div class="filter-bar" aria-label="Project filters">
+        <div class="filter-bar-inner">
+          <span class="filter-label">Filter</span>
+          <div class="filter-buttons" id="filter-buttons" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" data-filter="Graphic Design" aria-pressed="false">Graphic Design</button>
+            <button class="filter-btn" data-filter="Branding" aria-pressed="false">Branding</button>
+            <button class="filter-btn" data-filter="Photography" aria-pressed="false">Photography</button>
+            <button class="filter-btn" data-filter="Typography" aria-pressed="false">Typography</button>
+            <button class="filter-btn" data-filter="Digital Design" aria-pressed="false">Digital Design</button>
+            <button class="filter-btn" data-filter="School Projects" aria-pressed="false">School Projects</button>
+            <button class="filter-btn" data-filter="Experiments" aria-pressed="false">Experiments</button>
+          </div>
+          <p class="filter-count"><span id="projects-visible-count">0</span> / <span id="projects-count-total">0</span></p>
+        </div>
+      </div>
+
+      <!-- Projects grid -->
+      <section class="projects-listing" aria-label="Project gallery">
+        <div class="container">
+          <div class="projects-grid" id="projects-grid">
+            <!-- Rendered by js/projects.js -->
+          </div>
+          <div class="projects-empty" id="projects-empty">
+            <p>No projects in this category yet. Check back soon.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ==================== DETAIL VIEW ==================== -->
+    <article class="project-detail" id="project-detail" aria-labelledby="detail-title">
+      <div class="project-detail-inner">
+        <a class="detail-back" href="projects.html" id="detail-back">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M19 12H5M11 6l-6 6 6 6"/>
+          </svg>
+          <span>Back to projects</span>
+        </a>
+
+        <div class="detail-hero">
+          <div class="detail-hero-left">
+            <p class="detail-category" id="detail-category"></p>
+            <h1 class="detail-title" id="detail-title"></h1>
+          </div>
+          <div class="detail-hero-right">
+            <p class="detail-year" id="detail-year"></p>
+          </div>
+        </div>
+
+        <div class="detail-cover">
+          <img id="detail-cover-img" src="" alt="" width="1600" height="900">
+        </div>
+
+        <div class="detail-info">
+          <div class="detail-meta-block">
+            <div class="meta-item">
+              <span class="meta-label">Category</span>
+              <p class="meta-value" id="detail-meta-category"></p>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Year</span>
+              <p class="meta-value" id="detail-meta-year"></p>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Tools</span>
+              <div class="meta-tools" id="detail-tools"></div>
+            </div>
+          </div>
+          <div class="detail-description-block">
+            <p class="detail-lead" id="detail-description"></p>
+            <p class="detail-body" id="detail-body"></p>
+            <div class="detail-external" id="detail-external"></div>
+          </div>
+        </div>
+
+        <div class="detail-gallery" id="detail-gallery">
+          <div class="detail-gallery-header">
+            <p class="detail-gallery-title">Project gallery</p>
+            <p class="section-label">
+              <span class="label-line" aria-hidden="true"></span>
+              <span class="label-text">Visuals</span>
+            </p>
+          </div>
+          <div class="gallery-grid" id="gallery-grid">
+            <!-- gallery images rendered here -->
+          </div>
+        </div>
+
+        <nav class="detail-nav" aria-label="Project navigation">
+          <a class="detail-nav-link prev" id="detail-prev" href="#">
+            <span class="detail-nav-dir">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+              <span>Previous</span>
+            </span>
+            <span class="detail-nav-title" id="detail-prev-title"></span>
+          </a>
+
+          <a class="detail-nav-all" href="projects.html">All projects</a>
+
+          <a class="detail-nav-link next" id="detail-next" href="#">
+            <span class="detail-nav-dir">
+              <span>Next</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+            <span class="detail-nav-title" id="detail-next-title"></span>
+          </a>
+        </nav>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-wordmark">PALA<span class="brand-dot" aria-hidden="true"></span></span>
+        <p class="footer-tagline">Designing. Experimenting. Creating.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="about.html">About</a>
+        <a href="about.html#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <span>&copy; <span id="footer-year"></span> Jay / Pala</span>
+        <span>Grafisch Lyceum Rotterdam</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/projects.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
